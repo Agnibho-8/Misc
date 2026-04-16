@@ -1,0 +1,496 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ArtifactsWorkspaceSettings">
+    <artifacts-to-build>
+      <artifact name="levelUp:jar" />
+    </artifacts-to-build>
+  </component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="80b48463-8c45-48f5-8103-c8b58e98c14d" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/artifacts/levelUp_jar.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/codeStyles/Project.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/codeStyles/codeStyleConfig.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jpa-buddy.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/1/d/1d5fa7628c3d3a82ceb8c0431cf6edbeedbe0a5b" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/2/8/2845530d18830d7a3b27ecc0985a2505a9c1e24c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/3/d/3d69263e4fd6f8000a9aaab5e7d4a3e8f62c625e" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/4/0/40410e3209000b5c3681afd6b410a60d4c6e51b8" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/4/4/442292b8a7efeabbe4cc176709b833b1792140ec" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/4/c/4cdc9eeecbed74595c6f4bd4b03ac4cae7ecac7e" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/6/0/60a6f3c6a6224f2cec558e4a7c255b04cd0f3636" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/6/3/63d9327eb3ea6e36539c770e9bab4bd15c8d47c6" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/6/7/6737ea0eb22ed6d452e3ca1a270a5038f32e612b" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/7/7/7736d7664c59a283dcddf73f35a538f23c3e3629" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/9/2/924f089edb4af5ee45c8a9d1129cd28e2b368138" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/9/6/96334d0c49108c3aabcecd4ed252d99a8b69c4d1" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/9/b/9bb69258cc7cf0f608610413825dcd7481453783" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/a/3/a3eac42547a064c06135c308c46806ac0b26d802" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/a/a/aa760d03aa56315ba284e3af1c8cfb960a59e910" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/b/b/bb56f890557746ac3e722630f5a05a11f250c74f" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/e/d/edc405e7c7a8aa2e574b6f17acd6bb05e09ae2b4" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/f/a/fae06f9bffd8c21522787a9cd06380d93f162b51" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/f/a/faef9058078e9716420e966c0c5be12c417e8535" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/issuestore/index.pb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/1/d/1d5fa7628c3d3a82ceb8c0431cf6edbeedbe0a5b" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/2/8/2845530d18830d7a3b27ecc0985a2505a9c1e24c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/3/d/3d69263e4fd6f8000a9aaab5e7d4a3e8f62c625e" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/4/0/40410e3209000b5c3681afd6b410a60d4c6e51b8" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/4/4/442292b8a7efeabbe4cc176709b833b1792140ec" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/4/c/4cdc9eeecbed74595c6f4bd4b03ac4cae7ecac7e" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/6/0/60a6f3c6a6224f2cec558e4a7c255b04cd0f3636" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/6/3/63d9327eb3ea6e36539c770e9bab4bd15c8d47c6" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/6/7/6737ea0eb22ed6d452e3ca1a270a5038f32e612b" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/7/7/7736d7664c59a283dcddf73f35a538f23c3e3629" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/9/2/924f089edb4af5ee45c8a9d1129cd28e2b368138" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/9/6/96334d0c49108c3aabcecd4ed252d99a8b69c4d1" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/9/b/9bb69258cc7cf0f608610413825dcd7481453783" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/a/3/a3eac42547a064c06135c308c46806ac0b26d802" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/a/a/aa760d03aa56315ba284e3af1c8cfb960a59e910" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/b/b/bb56f890557746ac3e722630f5a05a11f250c74f" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/e/d/edc405e7c7a8aa2e574b6f17acd6bb05e09ae2b4" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/f/a/fae06f9bffd8c21522787a9cd06380d93f162b51" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/f/a/faef9058078e9716420e966c0c5be12c417e8535" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/sonarlint/securityhotspotstore/index.pb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LevelUp-Java.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/META-INF/MANIFEST.MF" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/_enum/EnumConstructorExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/classloader/URLClassLoaderTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/agnibho/lambdas/copyconstructor/CC.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/agnibho/lambdas/copyconstructor/Person.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/comparator/ComparatorExample1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/comparator/ComparatorExample2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/comparator/ComparatorWithKeyExtractorExample1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/concepts/JavaPassByValue.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/concurrency/callable/CallableExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/concurrency/completablefuture/LetsAsync.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/concurrency/example1/EnergySourceBadCode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/concurrency/example1/EnergySourceGoodCode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/concurrency/example1/FancyEnergySource.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/concurrency/executor/TestExecutor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/concurrency/future/CompletableFutureExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/concurrency/future/FutureExample1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/concurrency/future/WaitAsync.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/concurrency/synchronization/ResourceManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/concurrency/synchronization/ResourceManagerDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/dsa/SortMapByValue.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/javaparser/SourceCodeParser.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/jfr/security/TLSClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/jfr/security/TLSServer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/jfr/security/profile.jfc" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/network/CertificateExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/network/Client.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/network/Hostname.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/network/JfrCertificateExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/network/Sample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/network/TlsVersionsClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/network/TryHttp3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/network/X509CertificateExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/network/X509Trial.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/network/servers/PublicServer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/network/transport/TCP.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/network/transport/UDP.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/oops/IamGood.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/oops/MySubClass.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/oops/MySuperClass.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/random/Checksum.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/random/CurrentDir.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/random/Random1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/random/Rndm10.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/random/Rndm11.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/random/Rndm2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/random/Rndm3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/random/Rndm4.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/random/Rndm5.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/random/Rndm6.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/random/Rndm7.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/random/Rndm8.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/random/Rndm9.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/random/SampleApp.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/reflection/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/signedjar/GenerateKeyPairAndSignJar.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/staticblock/StaticBlock1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/streams/StreamOfNullable.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/system/properties/JDKprops.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/systemutils/ExampleApacheSystemUtils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/userpriviledges/NonRootUser.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CodeStyleSettingsInfer">
+    <option name="done" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectCodeStyleSettingsMigration">
+    <option name="version" value="2" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="2JjTwT7SuncRloUeJb0JyuQpMIV" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.ComparatorExample1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ComparatorExample2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ComparatorWithKeyExtractorExample1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.IamGood.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LetsAsync.executor&quot;: &quot;Run&quot;,
+    &quot;Application.NonRootUser.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ResourceManagerDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Rndm11.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Rndm8.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Rndm9.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TestExecutor.executor&quot;: &quot;Run&quot;,
+    &quot;Application.UDP.executor&quot;: &quot;Run&quot;,
+    &quot;Downloaded.Files.Path.Enabled&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.Annotations&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.JavaDocs&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.Sources&quot;: &quot;false&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/ahomchow/codebase/personal/Misc&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Artifacts&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.projectsettings.compiler.javacompiler&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="jfr.security" />
+      <recent name="concurrency.example1" />
+    </key>
+  </component>
+  <component name="RunAnythingCache">
+    <option name="myCommands">
+      <command value="mvn clean" />
+      <command value="mvn install" />
+    </option>
+  </component>
+  <component name="RunManager" selected="Application.NonRootUser">
+    <configuration name="GenerateKeyPairAndSignJar" type="Application" factoryName="Application" nameIsGenerated="true">
+      <option name="ALTERNATIVE_JRE_PATH" value="zulu-17" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="MAIN_CLASS_NAME" value="signedjar.GenerateKeyPairAndSignJar" />
+      <module name="levelUp" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="signedjar.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="IamGood" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="oops.IamGood" />
+      <module name="levelUp" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="oops.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="NonRootUser" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="userpriviledges.NonRootUser" />
+      <module name="levelUp" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="userpriviledges.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Rndm11" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="random.Rndm11" />
+      <module name="levelUp" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="random.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Rndm9" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="random.Rndm9" />
+      <module name="levelUp" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="random.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TestExecutor" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="concurrency.executor.TestExecutor" />
+      <module name="levelUp" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="concurrency.executor.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TlsVersionsClient" type="Application" factoryName="Application" nameIsGenerated="true">
+      <option name="ALTERNATIVE_JRE_PATH" value="17" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="MAIN_CLASS_NAME" value="network.TlsVersionsClient" />
+      <module name="levelUp" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="network.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="Misc" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="Misc" />
+      <option name="filePath" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="Application.TlsVersionsClient" />
+      <item itemvalue="Application.GenerateKeyPairAndSignJar" />
+      <item itemvalue="Application.NonRootUser" />
+      <item itemvalue="Application.Rndm11" />
+      <item itemvalue="Application.IamGood" />
+      <item itemvalue="Application.TestExecutor" />
+      <item itemvalue="Application.Rndm9" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.NonRootUser" />
+        <item itemvalue="Application.Rndm11" />
+        <item itemvalue="Application.IamGood" />
+        <item itemvalue="Application.TestExecutor" />
+        <item itemvalue="Application.Rndm9" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="80b48463-8c45-48f5-8103-c8b58e98c14d" name="Changes" comment="" />
+      <created>1672590730832</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1672590730832</updated>
+      <workItem from="1672590732181" duration="1795000" />
+      <workItem from="1672632780131" duration="599000" />
+      <workItem from="1683899268505" duration="3803000" />
+      <workItem from="1684058993378" duration="1360000" />
+      <workItem from="1684271371093" duration="614000" />
+      <workItem from="1684299663613" duration="855000" />
+      <workItem from="1685432099958" duration="385000" />
+      <workItem from="1685526441513" duration="28000" />
+      <workItem from="1686297250867" duration="577000" />
+      <workItem from="1686565847319" duration="399000" />
+      <workItem from="1686898915583" duration="1526000" />
+      <workItem from="1687510505764" duration="660000" />
+      <workItem from="1688542527336" duration="392000" />
+      <workItem from="1688542938936" duration="80000" />
+      <workItem from="1688543914971" duration="636000" />
+      <workItem from="1688712983128" duration="242000" />
+      <workItem from="1688982341370" duration="112000" />
+      <workItem from="1689242551774" duration="616000" />
+      <workItem from="1690377628371" duration="39000" />
+      <workItem from="1690377729229" duration="78000" />
+      <workItem from="1693333020325" duration="42000" />
+      <workItem from="1693333076540" duration="623000" />
+      <workItem from="1693493187322" duration="803000" />
+      <workItem from="1693754317718" duration="2721000" />
+      <workItem from="1693803799065" duration="6126000" />
+      <workItem from="1693810567706" duration="6297000" />
+      <workItem from="1693858816044" duration="14000" />
+      <workItem from="1695103505125" duration="15000" />
+      <workItem from="1698417572985" duration="3813000" />
+      <workItem from="1698423152433" duration="1599000" />
+      <workItem from="1698476353521" duration="325000" />
+      <workItem from="1698993482039" duration="670000" />
+      <workItem from="1701099690964" duration="81000" />
+      <workItem from="1701174490302" duration="340000" />
+      <workItem from="1701969005975" duration="1000" />
+      <workItem from="1702899114350" duration="8797000" />
+      <workItem from="1702968513939" duration="11000" />
+      <workItem from="1703245609494" duration="3907000" />
+      <workItem from="1703495903368" duration="319000" />
+      <workItem from="1704301848966" duration="5994000" />
+      <workItem from="1704353237869" duration="5345000" />
+      <workItem from="1704373071701" duration="1000" />
+      <workItem from="1704373086634" duration="1000" />
+      <workItem from="1704377721664" duration="1702000" />
+      <workItem from="1704529752949" duration="4071000" />
+      <workItem from="1704717984458" duration="41000" />
+      <workItem from="1704723884814" duration="49000" />
+      <workItem from="1704865234659" duration="1346000" />
+      <workItem from="1705172101142" duration="478000" />
+      <workItem from="1705173952722" duration="1128000" />
+      <workItem from="1705214602477" duration="22000" />
+      <workItem from="1705215724738" duration="608000" />
+      <workItem from="1705260466188" duration="814000" />
+      <workItem from="1705434296397" duration="106000" />
+      <workItem from="1705653738366" duration="997000" />
+      <workItem from="1705655594078" duration="826000" />
+      <workItem from="1705658083753" duration="39000" />
+      <workItem from="1706462705149" duration="851000" />
+      <workItem from="1707941581998" duration="422000" />
+      <workItem from="1707942241944" duration="341000" />
+      <workItem from="1708007859014" duration="2342000" />
+      <workItem from="1708095870024" duration="3995000" />
+      <workItem from="1708155508792" duration="5224000" />
+      <workItem from="1708268054397" duration="635000" />
+      <workItem from="1709121103334" duration="6960000" />
+      <workItem from="1709531570975" duration="7404000" />
+      <workItem from="1709629961282" duration="4125000" />
+      <workItem from="1709664585586" duration="1973000" />
+      <workItem from="1709719223687" duration="4691000" />
+      <workItem from="1709792019551" duration="4275000" />
+      <workItem from="1709873805151" duration="977000" />
+      <workItem from="1710744446751" duration="2073000" />
+      <workItem from="1711265528857" duration="604000" />
+      <workItem from="1712945624182" duration="45000" />
+      <workItem from="1712945691575" duration="626000" />
+      <workItem from="1713039165549" duration="513000" />
+      <workItem from="1713163275519" duration="734000" />
+      <workItem from="1714042711260" duration="694000" />
+      <workItem from="1714587003985" duration="477000" />
+      <workItem from="1714976733839" duration="1994000" />
+      <workItem from="1714987883695" duration="68000" />
+      <workItem from="1715252183704" duration="602000" />
+      <workItem from="1715596275846" duration="806000" />
+      <workItem from="1716537605381" duration="616000" />
+      <workItem from="1718001706441" duration="699000" />
+      <workItem from="1718902852535" duration="566000" />
+      <workItem from="1719609402256" duration="2036000" />
+      <workItem from="1721238021001" duration="259000" />
+      <workItem from="1721244632977" duration="752000" />
+      <workItem from="1721295615617" duration="584000" />
+      <workItem from="1721299716969" duration="1112000" />
+      <workItem from="1721374784668" duration="806000" />
+      <workItem from="1724737020620" duration="222000" />
+      <workItem from="1728968364030" duration="100000" />
+      <workItem from="1732632994252" duration="335000" />
+      <workItem from="1732633543224" duration="160000" />
+      <workItem from="1732685841578" duration="50000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/com/agnibho/lambdas/copyconstructor/CC.java</url>
+          <line>9</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/random/Rndm7.java</url>
+          <line>21</line>
+          <option name="timeStamp" value="8" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/concurrency/example1/EnergySourceBadCode.java</url>
+          <line>18</line>
+          <option name="timeStamp" value="9" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/signedjar/GenerateKeyPairAndSignJar.java</url>
+          <line>88</line>
+          <option name="timeStamp" value="10" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>

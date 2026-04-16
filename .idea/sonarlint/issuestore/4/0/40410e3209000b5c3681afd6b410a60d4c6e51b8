@@ -1,0 +1,10 @@
+
+u
+java:S1602"SRemove useless curly braces around statement and then remove useless return keyword(©Ó—ıÿÿÿÿ8ª‹÷Í1
+o
+java:S1602"SRemove useless curly braces around statement and then remove useless return keyword(³Ë•m8ª‹÷Í1
+I
+java:S1602",Remove useless curly braces around statement(†œÍ’8«‹÷Í1
+]
+java:S1612"@Replace this lambda with method reference 'System.out::println'.(†œÍ’8«‹÷Í1
+Z	java:S106"9Replace this use of System.out or System.err by a logger.(®ıáëûÿÿÿÿ8¬‹÷Í1

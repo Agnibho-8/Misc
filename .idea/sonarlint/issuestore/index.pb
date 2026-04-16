@@ -1,0 +1,39 @@
+
+=
+src/Main.java,9/2/924f089edb4af5ee45c8a9d1129cd28e2b368138
+R
+"src/main/java/reflection/README.md,9/6/96334d0c49108c3aabcecd4ed252d99a8b69c4d1
+g
+7src/main/java/concurrency/callable/CallableExample.java,a/a/aa760d03aa56315ba284e3af1c8cfb960a59e910
+n
+>src/main/java/concurrency/future/CompletableFutureExample.java,4/0/40410e3209000b5c3681afd6b410a60d4c6e51b8
+_
+/src/main/java/_enum/EnumConstructorExample.java,4/c/4cdc9eeecbed74595c6f4bd4b03ac4cae7ecac7e
+i
+9src/main/java/com/agnibho/lambdas/copyconstructor/CC.java,7/7/7736d7664c59a283dcddf73f35a538f23c3e3629
+O
+src/main/java/random/Rndm2.java,9/b/9bb69258cc7cf0f608610413825dcd7481453783
+[
++src/main/java/staticblock/StaticBlock1.java,6/7/6737ea0eb22ed6d452e3ca1a270a5038f32e612b
+O
+src/main/java/random/Rndm6.java,6/3/63d9327eb3ea6e36539c770e9bab4bd15c8d47c6
+g
+7src/main/java/systemutils/ExampleApacheSystemUtils.java,f/a/fae06f9bffd8c21522787a9cd06380d93f162b51
+O
+src/main/java/random/Rndm5.java,6/0/60a6f3c6a6224f2cec558e4a7c255b04cd0f3636
+m
+=src/main/java/com/agnibho/lambdas/copyconstructor/Person.java,1/d/1d5fa7628c3d3a82ceb8c0431cf6edbeedbe0a5b
+Q
+!src/main/java/random/Random1.java,f/a/faef9058078e9716420e966c0c5be12c417e8535
+O
+src/main/java/random/Rndm3.java,2/8/2845530d18830d7a3b27ecc0985a2505a9c1e24c
+O
+src/main/java/random/Rndm4.java,a/3/a3eac42547a064c06135c308c46806ac0b26d802
+R
+"src/main/java/random/Checksum.java,e/d/edc405e7c7a8aa2e574b6f17acd6bb05e09ae2b4
+7
+pom.xml,4/4/442292b8a7efeabbe4cc176709b833b1792140ec
+T
+$src/main/java/random/CurrentDir.java,b/b/bb56f890557746ac3e722630f5a05a11f250c74f
+f
+6src/main/java/signedjar/GenerateKeyPairAndSignJar.java,3/d/3d69263e4fd6f8000a9aaab5e7d4a3e8f62c625e

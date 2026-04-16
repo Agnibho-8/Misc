@@ -1,0 +1,22 @@
+
+g	java:S1120"FDefine and throw a dedicated exception instead of using a generic one.(‹šï‘ùÿÿÿÿ8ƒ­¡ü¥1
+g	java:S1128"FDefine and throw a dedicated exception instead of using a generic one.(…æ®øÿÿÿÿ8ƒ­¡ü¥1
+b	java:S112X"FDefine and throw a dedicated exception instead of using a generic one.(Ó¡ß8ƒ­¡ü¥1
+
+java:S14883"_Immediately return this expression instead of assigning it to the temporary variable "keyPair".(ÊÖˆ·üÿÿÿÿ8ƒ­¡ü¥1
+c
+java:S1075O"ARefactor your code to get this URI from a customizable parameter.(×‘¨Ïüÿÿÿÿ8¬·°ü¥1
+d
+java:S1874\"BRemove this use of "X509V3CertificateGenerator"; it is deprecated.(¬³òşÿÿÿÿ8“­¡ü¥1
+d
+java:S1874\"BRemove this use of "X509V3CertificateGenerator"; it is deprecated.(¬³òşÿÿÿÿ8“­¡ü¥1
+R
+java:S1874^"5Remove this use of "X509Principal"; it is deprecated.(¶±³—8”­¡ü¥1
+R
+java:S1874a"5Remove this use of "X509Principal"; it is deprecated.(ã•Ïğ8”­¡ü¥1
+a
+java:S1874d"?Remove this use of "generateX509Certificate"; it is deprecated.(˜û’ùÿÿÿÿ8•­¡ü¥1
+R
+java:S1068"5Remove this unused "CERTIFICATE_ALIAS" private field.(½¾Äˆ8•­¡ü¥1
+V
+java:S1068"4Remove this unused "CERTIFICATE_NAME" private field.(Œ¾ß¹ùÿÿÿÿ8•­¡ü¥1

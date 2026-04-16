@@ -1,0 +1,11 @@
+
+P
+java:S1121".Extract the assignment out of this expression.(¼ÚßŸøÿÿÿÿ8Ñôù’1
+ƒ
+java:S3008"aRename this field "MACOS_JAVA_DEFULT_PATH" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(é¥¡ıÿÿÿÿ8şÃ‘ù’1
+c
+java:S1075"ARefactor your code to get this URI from a customizable parameter.(é¥¡ıÿÿÿÿ8„‚ù’1
+Z	java:S106"9Replace this use of System.out or System.err by a logger.(²á’êıÿÿÿÿ8¹ùù’1
+U	java:S106"9Replace this use of System.out or System.err by a logger.(¬ÃÍ“8ü÷’™1
+M
+java:S1481"0Remove this unused "macJavaPath" local variable.(Àşö¾8Õôù’1
